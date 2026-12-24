@@ -4,6 +4,10 @@ Use [Leap Avatars](https://github.com/leap-ai/leap-ai-avatars) to turn one selfi
 
 The original example calls the former Remix API. Do not use the old demo or enter an API key in a browser. The source and previous instructions remain in the commit history.
 
+## Can I run this entirely offline?
+
+The Avatars demo works offline after you download it. It shows a fixed illustration. To make an avatar from a photo, you need an internet connection. You can preview the photo locally. When you give permission and select **Check price**, the app uploads it to Leap. Generating an image uses paid credit.
+
 ## Build with the current API
 
 1. Keep the API key on your server.
